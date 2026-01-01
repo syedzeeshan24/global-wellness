@@ -1,0 +1,30 @@
+.hero {
+  height: 90vh;
+  background: url('https://source.unsplash.com/1600x900/?wellness,meditation') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero .overlay {
+  text-align: center;
+  color: white;
+  background: rgba(0,0,0,0.4);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.btn-cta {
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  background: linear-gradient(45deg,#6dd5ed,#2193b0);
+  color: white;
+  font-weight: bold;
+  transition: 0.3s all;
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}

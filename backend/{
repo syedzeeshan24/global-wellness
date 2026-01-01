@@ -1,0 +1,133 @@
+const italianRecipes = [
+  {
+    name: "Spaghetti Bolognese",
+    diet: ["Non-Vegetarian"],
+    region: "Italy",
+    calories: 520,
+    protein: 25,
+    fat: 15,
+    carbs: 60,
+    ingredients: [
+      "200g spaghetti",
+      "250g ground beef",
+      "1 cup tomato sauce",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "2 tbsp olive oil",
+      "Salt and pepper to taste"
+    ],
+    instructions: [
+      "Boil spaghetti according to package instructions.",
+      "Heat olive oil in a pan and sauté onion and garlic until soft.",
+      "Add ground beef and cook until browned.",
+      "Add tomato sauce, salt, and pepper, simmer for 10 minutes.",
+      "Combine spaghetti with sauce and serve hot."
+    ],
+    image: "https://example.com/spaghetti-bolognese.jpg",
+    description: "Classic Italian pasta dish with a rich and savory meat sauce."
+  },
+  {
+    name: "Margherita Pizza",
+    diet: ["Vegetarian"],
+    region: "Italy",
+    calories: 300,
+    protein: 12,
+    fat: 10,
+    carbs: 40,
+    ingredients: [
+      "Pizza dough",
+      "1/2 cup tomato sauce",
+      "100g mozzarella cheese",
+      "Fresh basil leaves",
+      "2 tbsp olive oil"
+    ],
+    instructions: [
+      "Preheat oven to 220°C (430°F).",
+      "Spread tomato sauce over the dough.",
+      "Add mozzarella and basil leaves.",
+      "Drizzle with olive oil and bake for 12–15 minutes until crust is golden."
+    ],
+    image: "https://example.com/margherita-pizza.jpg",
+    description: "Simple and classic pizza with fresh mozzarella and basil."
+  },
+  {
+    name: "Lasagna",
+    diet: ["Non-Vegetarian"],
+    region: "Italy",
+    calories: 600,
+    protein: 30,
+    fat: 25,
+    carbs: 50,
+    ingredients: [
+      "Lasagna noodles",
+      "250g ground beef",
+      "1 cup ricotta cheese",
+      "1 cup mozzarella cheese",
+      "2 cups tomato sauce",
+      "1 onion, chopped",
+      "2 cloves garlic, minced"
+    ],
+    instructions: [
+      "Preheat oven to 180°C (350°F).",
+      "Cook lasagna noodles according to package instructions.",
+      "Sauté onion and garlic, add ground beef until browned.",
+      "Mix ricotta cheese with cooked beef and tomato sauce.",
+      "Layer noodles, meat mixture, and mozzarella in a baking dish.",
+      "Bake for 30–35 minutes until golden and bubbly."
+    ],
+    image: "https://example.com/lasagna.jpg",
+    description: "Layered pasta dish with rich meat sauce and cheese."
+  },
+  {
+    name: "Risotto alla Milanese",
+    diet: ["Vegetarian"],
+    region: "Italy",
+    calories: 450,
+    protein: 12,
+    fat: 18,
+    carbs: 60,
+    ingredients: [
+      "1 cup Arborio rice",
+      "1 small onion, chopped",
+      "3 cups vegetable broth",
+      "2 tbsp butter",
+      "1/4 tsp saffron threads",
+      "50g Parmesan cheese, grated"
+    ],
+    instructions: [
+      "Heat butter in a pan and sauté onion until translucent.",
+      "Add rice and toast for 2 minutes.",
+      "Add saffron and gradually stir in broth, one ladle at a time.",
+      "Cook until rice is creamy and tender.",
+      "Stir in Parmesan cheese and serve hot."
+    ],
+    image: "https://example.com/risotto.jpg",
+    description: "Creamy risotto flavored with saffron and Parmesan."
+  },
+  {
+    name: "Tiramisu",
+    diet: ["Vegetarian"],
+    region: "Italy",
+    calories: 400,
+    protein: 6,
+    fat: 20,
+    carbs: 45,
+    ingredients: [
+      "200g ladyfinger biscuits",
+      "2 eggs, separated",
+      "100g sugar",
+      "250g mascarpone cheese",
+      "1 cup strong coffee, cooled",
+      "2 tbsp cocoa powder"
+    ],
+    instructions: [
+      "Beat egg yolks with sugar until creamy, fold in mascarpone.",
+      "Whip egg whites until stiff peaks form, gently fold into mascarpone mixture.",
+      "Dip ladyfingers in coffee and layer in a dish.",
+      "Spread mascarpone mixture over biscuits, repeat layers.",
+      "Dust with cocoa powder and chill for 2–3 hours before serving."
+    ],
+    image: "https://example.com/tiramisu.jpg",
+    description: "Famous Italian dessert with layers of coffee-soaked biscuits and creamy mascarpone."
+  }
+];

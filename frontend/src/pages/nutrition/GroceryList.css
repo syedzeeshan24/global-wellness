@@ -1,0 +1,360 @@
+/* GroceryList.css */
+
+/* Container & theme */
+.grocery-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+.grocery-container.light {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.grocery-container.dark {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+/* Header */
+.grocery-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.theme-toggle button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: #fff;
+  transition: transform 0.2s;
+}
+
+.theme-toggle button:hover {
+  transform: scale(1.05);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.controls input,
+.controls select {
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.controls input:focus,
+.controls select:focus {
+  border-color: #ff5e62;
+  box-shadow: 0 0 5px #ff5e62;
+}
+
+/* Bulk actions */
+.bulk-actions {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.bulk-actions button {
+  margin: 5px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #00b894;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.bulk-actions button:hover {
+  transform: scale(1.05);
+}
+
+/* Progress bar */
+.progress-bar {
+  background-color: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px;
+  height: 25px;
+}
+
+.progress-bar .progress {
+  background: linear-gradient(90deg, #00b894, #55efc4);
+  height: 100%;
+  width: 0;
+  transition: width 0.3s;
+}
+
+.progress-bar span {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  line-height: 25px;
+  font-weight: bold;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.grocery-container.dark .card {
+  background-color: #2c2c2c;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Product image */
+.product-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Card left */
+.card-left {
+  flex: 1;
+}
+
+.card-left h2 {
+  margin: 5px 0;
+}
+
+.card-left input {
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 80px;
+}
+
+/* Card actions */
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-actions button,
+.card-actions .buy-now {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.card-actions button.purchase {
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+}
+
+.card-actions button.undo {
+  background: linear-gradient(90deg, #636e72, #b2bec3);
+}
+
+.card-actions .buy-now {
+  background: linear-gradient(90deg, #00b894, #55efc4);
+}
+
+.card-actions button:hover,
+.card-actions .buy-now:hover {
+  transform: scale(1.05);
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.fruits { background-color: #ffcccc; color: #800000; }
+.vegetables { background-color: #ccffcc; color: #006400; }
+.protein { background-color: #cce0ff; color: #003366; }
+.grains { background-color: #fff0b3; color: #996600; }
+.others { background-color: #e6e6e6; color: #333; }
+
+/* Weekly Planner */
+.weekly-plan {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.day-column {
+  background-color: #f0f0f0;
+  border-radius: 15px;
+  padding: 10px;
+  min-height: 100px;
+}
+
+.grocery-container.dark .day-column {
+  background-color: #3a3a3a;
+}
+
+.day-column h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.plan-item {
+  background-color: #dfe6e9;
+  margin-bottom: 5px;
+  padding: 5px 8px;
+  border-radius: 10px;
+  cursor: grab;
+}
+
+.grocery-container.dark .plan-item {
+  background-color: #636e72;
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weekly-plan {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Buy Now Dropdown */
+.buy-dropdown {
+  position: absolute;
+  background: #f0f8ff; /* default light background */
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 160px;
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: fadeSlideIn 0.2s forwards;
+}
+
+/* Triangle pointer */
+.buy-dropdown::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 20px; 
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #f0f8ff;
+}
+
+/* Store links styling */
+.buy-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 5px 0;
+  transition: transform 0.15s, background 0.2s;
+  border-radius: 6px;
+  padding-left: 8px;
+}
+
+/* Individual store colors */
+.buy-dropdown a:nth-child(1) { background: #FF9900; color: white; } /* Amazon */
+.buy-dropdown a:nth-child(2) { background: #0071CE; color: white; } /* Walmart */
+.buy-dropdown a:nth-child(3) { background: #FF5A1F; color: white; } /* Instacart */
+.buy-dropdown a:nth-child(4) { background: #005DAA; color: white; } /* Costco */
+.buy-dropdown a:nth-child(5) { background: #CC0000; color: white; } /* Target */
+.buy-dropdown a:nth-child(6) { background: #1C6B33; color: white; } /* ALDI */
+.buy-dropdown a:nth-child(7) { background: #006A4E; color: white; } /* Dollar Tree */
+.buy-dropdown a.tesco { background-color: #00539F; color: white; }  /* Tesco blue */
+.buy-dropdown a:hover {
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+
+/* Dropdown animation keyframes */
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dark mode for dropdown */
+.grocery-container.dark .buy-dropdown {
+  background: #2c2c2c;
+}
+
+.grocery-container.dark .buy-dropdown a {
+  color: white;
+  opacity: 0.9;
+}
+
+.grocery-container.dark .buy-dropdown a:hover {
+  opacity: 1;
+}

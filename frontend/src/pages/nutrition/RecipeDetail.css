@@ -1,0 +1,354 @@
+/* ===========================
+   Global Container
+=========================== */
+.recipe-detail-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  font-family: 'Arial', sans-serif;
+  color: #1f2937;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.recipe-detail-container.dark-mode {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+/* ===========================
+   Back Link
+=========================== */
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #10b981;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   Dark/Light Mode Toggle
+=========================== */
+.mode-toggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+.mode-toggle button {
+  padding: 0.5rem 1rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.mode-toggle button:hover {
+  background-color: #059669;
+}
+
+/* ===========================
+   Header
+=========================== */
+.recipe-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.recipe-header h1 {
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.premium-badge {
+  background: linear-gradient(90deg, #f59e0b, #10b981);
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rating-display {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 1rem;
+}
+
+/* ===========================
+   Favorite Button
+=========================== */
+.favorite-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: transform 0.2s;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.2);
+}
+
+/* ===========================
+   Main Section
+=========================== */
+.recipe-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.image-section img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.image-section img:hover {
+  transform: scale(1.02);
+}
+
+.details-section {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* ===========================
+   Description
+=========================== */
+.recipe-description {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* ===========================
+   Nutrition Cards
+=========================== */
+.nutrition-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.nutrition-card {
+  background-color: white;
+  color: #1f2937;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-weight: 500;
+  flex: 1;
+  min-width: 120px;
+  text-align: center;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.nutrition-card:hover {
+  transform: translateY(-3px);
+  background-color: #f0fdf4;
+}
+
+.recipe-detail-container.dark-mode .nutrition-card {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+.pie-chart-wrapper {
+  max-width: 250px;
+  margin-top: 1.5rem;
+}
+
+/* ===========================
+   Meal Planner Button
+=========================== */
+.meal-planner-btn {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.meal-planner-btn:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Tabs
+=========================== */
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.tabs button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px 6px 0 0;
+  background-color: #e5e7eb;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.tabs button.active {
+  background-color: #10b981;
+  color: white;
+}
+
+.recipe-detail-container.dark-mode .tabs button {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+.recipe-detail-container.dark-mode .tabs button.active {
+  background-color: #10b981;
+  color: white;
+}
+
+/* ===========================
+   Tab Content
+=========================== */
+.tab-content {
+  border: 1px solid #e5e7eb;
+  border-top: none;
+  padding: 1rem;
+  border-radius: 0 0 8px 8px;
+  background-color: white;
+  transition: background-color 0.3s;
+}
+
+.recipe-detail-container.dark-mode .tab-content {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+/* Ingredients List */
+.ingredients-list {
+  list-style: disc inside;
+}
+
+/* Completed Steps */
+.completed-step {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Step Timer Button */
+.step-timer-btn {
+  margin-left: 0.5rem;
+  background-color: #f59e0b;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: background-color 0.3s;
+}
+
+.step-timer-btn:hover {
+  background-color: #d97706;
+}
+
+.timer-display {
+  margin-left: 0.5rem;
+  font-weight: 600;
+  color: #ef4444;
+}
+
+/* ===========================
+   Premium AI Tips
+=========================== */
+.premium-tips p {
+  background: #d1fae5;
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+  border-left: 4px solid #10b981;
+  border-radius: 4px;
+}
+
+.recipe-detail-container.dark-mode .premium-tips p {
+  background: #065f46;
+  border-left: 4px solid #10b981;
+  color: #f9fafb;
+}
+
+/* ===========================
+   Video Walkthrough
+=========================== */
+.video-container video {
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ===========================
+   Related Recipes
+=========================== */
+.related-recipes h3 {
+  margin-bottom: 1rem;
+}
+
+.related-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.related-card {
+  text-decoration: none;
+  color: inherit;
+  width: 180px;
+  transition: transform 0.3s;
+}
+
+.related-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.related-card h4 {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.related-card:hover {
+  transform: translateY(-5px);
+}
